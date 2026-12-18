@@ -209,7 +209,8 @@ describe('source tree is free of the previous organisation', () => {
 
   it('contains none of the previous clinic names or domains', () => {
     const hits: string[] = [];
-    for (const file of files('src').filter((f) => /\.(ts|tsx|css|mjs)$/.test(f) && !f.includes('__tests__'))) {
+    // src/data/transition.ts holds the practice-requested CHCA transition notice (18 Dec 2026); it is the one exemption.
+    for (const file of files('src').filter((f) => /\.(ts|tsx|css|mjs)$/.test(f) && !f.includes('__tests__') && !/transition\.ts$/.test(f))) {
       const text = readFileSync(file, 'utf8');
       for (const word of FORBIDDEN) if (text.includes(word)) hits.push(`${file}: ${word}`);
     }

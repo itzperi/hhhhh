@@ -5,6 +5,7 @@ import { ClickTracker } from '@/components/layout/ClickTracker';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { MobileCallBar } from '@/components/layout/MobileCallBar';
+import { TransitionNotice } from '@/components/layout/TransitionNotice';
 import { BRAND, OFFICE, SITE_URL } from '@/data/site';
 import './globals.css';
 
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         >
           Skip to main content
         </a>
+        <TransitionNotice />
         <Header />
         <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
           {children}

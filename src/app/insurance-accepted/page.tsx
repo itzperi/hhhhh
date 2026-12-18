@@ -60,7 +60,7 @@ function PlansTable() {
         </table>
       </div>
       <p className="mt-4 max-w-3xl text-navy-800">
-        Plans and networks change, so confirm yours before your visit. Call {PHONES.main.display} with your plan name.
+        Accepted plans vary by provider. Please call {PHONES.main.display} to confirm coverage and provider availability before your visit.
       </p>
       <div className="mt-6">
         <ButtonLink href={telHref(PHONES.main.tel)} variant="primary">
